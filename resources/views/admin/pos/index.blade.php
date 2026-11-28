@@ -948,28 +948,33 @@
                     : '';
 
                 html += `
-                    <div class="pt-2.5 first:pt-0 flex items-center justify-between gap-2 text-xs">
-                        <div class="flex-1 min-w-0 pr-1">
-                            <h5 class="font-bold text-stone-800 text-xs leading-tight break-words" title="${item.name}">${item.name}</h5>
-                            <div class="flex items-center gap-1.5 mt-0.5">
-                                <span class="text-[10px] text-stone-400">${window.formatRupiah(item.price)} / ${item.unit}</span>
-                                ${variantBadge}
+                    <div class="py-2.5 border-b border-stone-100 last:border-0 space-y-1.5">
+                        <!-- Baris 1: Nama Produk Lengkap & Tombol Hapus -->
+                        <div class="flex items-start justify-between gap-2">
+                            <div class="min-w-0 flex-1">
+                                <h5 class="font-extrabold text-stone-900 text-xs sm:text-sm leading-snug break-words" title="${item.name}">${item.name}</h5>
+                                <div class="flex items-center gap-1.5 mt-0.5">
+                                    <span class="text-[11px] text-stone-400 font-medium">${window.formatRupiah(item.price)} / ${item.unit}</span>
+                                    ${variantBadge}
+                                </div>
+                            </div>
+                            <button type="button" onclick="removeFromCart('${item.key}')" title="Hapus dari keranjang" class="text-stone-300 hover:text-rose-600 transition p-1 cursor-pointer shrink-0">
+                                <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 7h14m-9 3v8m4-8v8M10 3h4a1 1 0 0 1 1 1v3H9V4a1 1 0 0 1 1-1ZM6 7h12v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V7Z"/></svg>
+                            </button>
+                        </div>
+
+                        <!-- Baris 2: Stepper Kuantitas (Bisa input langsung) & Subtotal Harga -->
+                        <div class="flex items-center justify-between pt-0.5">
+                            <div class="inline-flex items-center gap-1 bg-stone-100 p-0.5 rounded-lg border border-stone-200 shrink-0">
+                                <button type="button" onclick="updateCartQty('${item.key}', -1)" title="Kurangi 1 (-)" class="w-6 h-6 rounded bg-white text-stone-700 hover:bg-stone-200 hover:text-stone-900 text-xs font-black shadow-2xs transition flex items-center justify-center cursor-pointer active:scale-95 select-none">-</button>
+                                <input type="number" min="1" max="${item.stock || 9999}" value="${item.qty}" onchange="setCartDirectQty('${item.key}', this.value)" onfocus="this.select()" class="w-12 text-center font-black text-xs text-stone-900 bg-white border border-stone-200 rounded py-0.5 focus:outline-none focus:ring-1 focus:ring-[#C1440E] tabular-nums" title="Ketik jumlah pesanan langsung">
+                                <button type="button" onclick="updateCartQty('${item.key}', 1)" title="Tambah 1 (+)" class="w-6 h-6 rounded bg-white text-stone-700 hover:bg-stone-200 hover:text-stone-900 text-xs font-black shadow-2xs transition flex items-center justify-center cursor-pointer active:scale-95 select-none">+</button>
+                            </div>
+
+                            <div class="text-right">
+                                <span class="font-extrabold text-stone-900 text-xs sm:text-sm tabular-nums">${window.formatRupiah(item.price * item.qty)}</span>
                             </div>
                         </div>
-
-                        <div class="flex items-center gap-0.5 sm:gap-1 bg-stone-100 p-0.5 rounded-lg border border-stone-200">
-                            <button type="button" onclick="updateCartQty('${item.key}', -1)" title="Kurangi 1 (-)" class="w-6 h-6 rounded bg-white text-stone-700 hover:bg-stone-200 hover:text-stone-900 text-xs font-black shadow-2xs transition flex items-center justify-center cursor-pointer active:scale-95 select-none">-</button>
-                            <input type="number" min="1" max="${item.stock || 9999}" value="${item.qty}" onchange="setCartDirectQty('${item.key}', this.value)" onfocus="this.select()" class="w-11 sm:w-12 text-center font-black text-xs text-stone-900 bg-white border border-stone-200 rounded py-0.5 focus:outline-none focus:ring-1 focus:ring-[#C1440E] tabular-nums" title="Ketik jumlah pesanan langsung (misal: 100)">
-                            <button type="button" onclick="updateCartQty('${item.key}', 1)" title="Tambah 1 (+)" class="w-6 h-6 rounded bg-white text-stone-700 hover:bg-stone-200 hover:text-stone-900 text-xs font-black shadow-2xs transition flex items-center justify-center cursor-pointer active:scale-95 select-none">+</button>
-                        </div>
-
-                        <div class="text-right min-w-[70px]">
-                            <span class="font-black text-stone-900 text-xs tabular-nums">${window.formatRupiah(item.price * item.qty)}</span>
-                        </div>
-
-                        <button type="button" onclick="removeFromCart('${item.key}')" title="Hapus dari keranjang" class="text-stone-300 hover:text-rose-600 transition p-1 cursor-pointer">
-                            <span class="material-symbols-outlined text-[15px]">delete</span>
-                        </button>
                     </div>
                 `;
             }
