@@ -477,22 +477,26 @@
 </div>
 
 {{-- MODAL PILIH VARIAN SUHU (HANGAT / DINGIN) KHUSUS MINUMAN --}}
-<div id="modal-temp-variant" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-stone-900/60 backdrop-blur-xs p-4 transition-opacity">
-    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border border-stone-200 flex flex-col space-y-4 animate-in fade-in zoom-in-95 duration-150">
-        <div class="flex items-center justify-between">
-            <div class="flex items-center gap-2 text-[#C1440E]">
-                <span class="material-symbols-outlined text-[24px]">local_cafe</span>
-                <span class="text-xs font-black uppercase tracking-wider text-stone-600">Pilih Varian Suhu</span>
+<div id="modal-temp-variant" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-stone-900/60 backdrop-blur-sm p-4 transition-opacity">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl border border-stone-200 flex flex-col space-y-4 animate-in fade-in zoom-in-95 duration-150">
+        <div class="flex items-center justify-between pb-3 border-b border-stone-100">
+            <div class="flex items-center gap-2">
+                <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-orange-50 text-[#C1440E] border border-orange-200/60">
+                    <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 10h1a3 3 0 0 1 3 3v0a3 3 0 0 1-3 3h-1m-2 4H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2ZM9 2v2m3-2v2m3-2v2"/></svg>
+                </span>
+                <span class="text-xs font-black uppercase tracking-wider text-stone-700">Penyajian Minuman</span>
             </div>
-            <button type="button" onclick="closeTempModal()" class="w-8 h-8 rounded-full text-stone-400 hover:text-stone-700 hover:bg-stone-100 flex items-center justify-center transition cursor-pointer">
-                <span class="material-symbols-outlined text-[20px]">close</span>
+            <button type="button" onclick="closeTempModal()" class="w-8 h-8 rounded-lg text-stone-400 hover:text-stone-700 hover:bg-stone-100 flex items-center justify-center transition cursor-pointer">
+                <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
             </button>
         </div>
 
         <div>
-            <h3 id="modal-temp-name" class="font-bold text-stone-900 text-base leading-snug">Nama Minuman</h3>
-            <p id="modal-temp-price" class="text-xs text-[#C1440E] font-extrabold mt-0.5">Rp 0</p>
-            <p class="text-[11px] text-stone-500 mt-1">Pilih penyajian pesanan untuk minuman ini:</p>
+            <div class="flex items-baseline justify-between gap-2">
+                <h3 id="modal-temp-name" class="font-extrabold text-stone-900 text-base leading-tight">Nama Minuman</h3>
+                <span id="modal-temp-price" class="text-xs text-[#C1440E] font-black shrink-0">Rp 0</span>
+            </div>
+            <p class="text-[11px] text-stone-500 mt-1">Pilih temperatur penyajian pesanan untuk menu ini:</p>
         </div>
 
         <div class="grid grid-cols-2 gap-3 pt-1">
@@ -500,14 +504,14 @@
             <button 
                 type="button" 
                 onclick="applyTempChoice('Dingin')" 
-                class="group p-4 rounded-2xl border-2 border-sky-200 bg-sky-50/70 hover:bg-sky-100 hover:border-sky-500 active:scale-95 transition flex flex-col items-center justify-center text-center space-y-2 cursor-pointer shadow-xs"
+                class="group p-4 rounded-xl border-2 border-stone-200 hover:border-sky-500 bg-white hover:bg-sky-50/50 active:scale-95 transition-all flex flex-col items-center justify-center text-center space-y-2.5 cursor-pointer shadow-2xs hover:shadow-sm"
             >
-                <div class="w-12 h-12 rounded-xl bg-sky-500 text-white flex items-center justify-center shadow-sm group-hover:scale-110 transition duration-200 text-2xl">
-                    🧊
+                <div class="w-12 h-12 rounded-xl bg-sky-50 text-sky-600 border border-sky-200/80 flex items-center justify-center group-hover:bg-sky-500 group-hover:text-white transition duration-200">
+                    <svg class="w-6 h-6 group-hover:scale-110 transition-transform duration-200" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 3h12l-1 15a3 3 0 0 1-3 3H10a3 3 0 0 1-3-3L6 3Zm2 5h8m-7 4h6"/></svg>
                 </div>
                 <div>
-                    <span class="block font-black text-sky-950 text-sm">DINGIN</span>
-                    <span class="block text-[10px] text-sky-700 font-semibold">Segar Pakai Es</span>
+                    <span class="block font-black text-stone-900 group-hover:text-sky-700 text-sm tracking-wide">DINGIN</span>
+                    <span class="block text-[10px] text-stone-500 group-hover:text-sky-600 font-medium">Segar Dingin Es</span>
                 </div>
             </button>
 
@@ -515,14 +519,14 @@
             <button 
                 type="button" 
                 onclick="applyTempChoice('Hangat')" 
-                class="group p-4 rounded-2xl border-2 border-amber-200 bg-amber-50/70 hover:bg-amber-100 hover:border-amber-500 active:scale-95 transition flex flex-col items-center justify-center text-center space-y-2 cursor-pointer shadow-xs"
+                class="group p-4 rounded-xl border-2 border-stone-200 hover:border-amber-500 bg-white hover:bg-amber-50/50 active:scale-95 transition-all flex flex-col items-center justify-center text-center space-y-2.5 cursor-pointer shadow-2xs hover:shadow-sm"
             >
-                <div class="w-12 h-12 rounded-xl bg-amber-500 text-white flex items-center justify-center shadow-sm group-hover:scale-110 transition duration-200 text-2xl">
-                    ☕
+                <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 border border-amber-200/80 flex items-center justify-center group-hover:bg-amber-500 group-hover:text-white transition duration-200">
+                    <svg class="w-6 h-6 group-hover:scale-110 transition-transform duration-200" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 10h1a3 3 0 0 1 3 3v0a3 3 0 0 1-3 3h-1m-2 4H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2ZM9 2v2m3-2v2m3-2v2"/></svg>
                 </div>
                 <div>
-                    <span class="block font-black text-amber-950 text-sm">HANGAT</span>
-                    <span class="block text-[10px] text-amber-700 font-semibold">Hangat / Panas</span>
+                    <span class="block font-black text-stone-900 group-hover:text-amber-700 text-sm tracking-wide">HANGAT</span>
+                    <span class="block text-[10px] text-stone-500 group-hover:text-amber-600 font-medium">Seduh Hangat</span>
                 </div>
             </button>
         </div>
@@ -530,7 +534,7 @@
         <button 
             type="button" 
             onclick="closeTempModal()" 
-            class="w-full py-2.5 rounded-xl border border-stone-200 text-stone-600 font-bold text-xs hover:bg-stone-100 transition cursor-pointer"
+            class="w-full py-2.5 rounded-xl border border-stone-200 text-stone-600 font-bold text-xs hover:bg-stone-50 transition cursor-pointer"
         >
             Batal
         </button>
@@ -778,6 +782,42 @@
         window.renderCart();
     };
 
+    window.setCartDirectQty = function(cartKey, newQtyVal) {
+        if (!window.cart[cartKey]) return;
+        const item = window.cart[cartKey];
+        let qty = parseInt(newQtyVal, 10);
+        
+        if (isNaN(qty) || qty <= 0) {
+            if (confirm(`Hapus "${item.name}" dari keranjang pesanan?`)) {
+                delete window.cart[cartKey];
+            }
+            window.renderCart();
+            return;
+        }
+
+        if (item.stock !== undefined) {
+            let otherQtyForProduct = 0;
+            for (const k in window.cart) {
+                if (k !== cartKey && window.cart[k].productId === item.productId) {
+                    otherQtyForProduct += window.cart[k].qty;
+                }
+            }
+            if (otherQtyForProduct + qty > item.stock) {
+                const maxAvailable = Math.max(0, item.stock - otherQtyForProduct);
+                alert(`Kuantitas (${qty}) melebihi sisa stok yang tersedia (${item.stock} ${item.unit}). Jumlah disesuaikan ke stok maksimal (${maxAvailable}).`);
+                qty = maxAvailable;
+                if (qty <= 0) {
+                    delete window.cart[cartKey];
+                    window.renderCart();
+                    return;
+                }
+            }
+        }
+
+        item.qty = qty;
+        window.renderCart();
+    };
+
     window.removeFromCart = function(cartKey) {
         delete window.cart[cartKey];
         window.renderCart();
@@ -901,8 +941,8 @@
                 const item = window.cart[k];
                 const variantBadge = item.variant 
                     ? (item.variant.toLowerCase() === 'dingin'
-                        ? '<span class="inline-flex items-center gap-0.5 text-[9px] font-extrabold px-1.5 py-0.5 rounded-md bg-sky-100 text-sky-800 border border-sky-200">🧊 Dingin</span>'
-                        : '<span class="inline-flex items-center gap-0.5 text-[9px] font-extrabold px-1.5 py-0.5 rounded-md bg-amber-100 text-amber-800 border border-amber-200">☕ Hangat</span>')
+                        ? '<span class="inline-flex items-center gap-1 text-[9px] font-black px-1.5 py-0.5 rounded bg-sky-50 text-sky-700 border border-sky-200 uppercase tracking-wider">Dingin</span>'
+                        : '<span class="inline-flex items-center gap-1 text-[9px] font-black px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200 uppercase tracking-wider">Hangat</span>')
                     : '';
 
                 html += `
@@ -915,10 +955,10 @@
                             </div>
                         </div>
 
-                        <div class="flex items-center gap-1 bg-stone-100 p-0.5 rounded-lg border border-stone-200">
-                            <button type="button" onclick="updateCartQty('${item.key}', -1)" class="w-5 h-5 rounded bg-white text-stone-700 hover:bg-stone-200 text-xs font-black shadow-2xs transition flex items-center justify-center cursor-pointer">-</button>
-                            <span class="font-black w-5 text-center text-xs text-stone-900">${item.qty}</span>
-                            <button type="button" onclick="updateCartQty('${item.key}', 1)" class="w-5 h-5 rounded bg-white text-stone-700 hover:bg-stone-200 text-xs font-black shadow-2xs transition flex items-center justify-center cursor-pointer">+</button>
+                        <div class="flex items-center gap-0.5 sm:gap-1 bg-stone-100 p-0.5 rounded-lg border border-stone-200">
+                            <button type="button" onclick="updateCartQty('${item.key}', -1)" title="Kurangi 1 (-)" class="w-6 h-6 rounded bg-white text-stone-700 hover:bg-stone-200 hover:text-stone-900 text-xs font-black shadow-2xs transition flex items-center justify-center cursor-pointer active:scale-95 select-none">-</button>
+                            <input type="number" min="1" max="${item.stock || 9999}" value="${item.qty}" onchange="setCartDirectQty('${item.key}', this.value)" onfocus="this.select()" class="w-11 sm:w-12 text-center font-black text-xs text-stone-900 bg-white border border-stone-200 rounded py-0.5 focus:outline-none focus:ring-1 focus:ring-[#C1440E] tabular-nums" title="Ketik jumlah pesanan langsung (misal: 100)">
+                            <button type="button" onclick="updateCartQty('${item.key}', 1)" title="Tambah 1 (+)" class="w-6 h-6 rounded bg-white text-stone-700 hover:bg-stone-200 hover:text-stone-900 text-xs font-black shadow-2xs transition flex items-center justify-center cursor-pointer active:scale-95 select-none">+</button>
                         </div>
 
                         <div class="text-right min-w-[70px]">
