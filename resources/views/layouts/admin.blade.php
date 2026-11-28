@@ -52,7 +52,7 @@
                 <div class="flex items-center gap-2 sm:gap-3">
                     <!-- Public Website Preview Link -->
                     <a href="{{ route('home') }}" target="_blank" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-stone-600 bg-stone-100 hover:bg-stone-200 rounded-lg transition">
-                        <span>🌐</span>
+                        <svg class="w-4 h-4 text-stone-500" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0 0a8.949 8.949 0 0 0 4.951-1.488A3.987 3.987 0 0 0 13 16h-2a3.987 3.987 0 0 0-3.951 3.512A8.948 8.948 0 0 0 12 21Zm6.377-5.023A3.99 3.99 0 0 0 15 13.908V13a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v.908a3.99 3.99 0 0 0-3.377 2.069A8.966 8.966 0 0 1 3.05 12H6a2 2 0 0 0 2-2V9a2 2 0 0 0 2-2V4.05A8.97 8.97 0 0 1 12 3c1.238 0 2.41.252 3.472.709A2.001 2.001 0 0 0 17 5v2a2 2 0 0 0 2 2h1.95a8.966 8.966 0 0 1-2.573 6.977Z"/></svg>
                         <span>Lihat Web</span>
                     </a>
 
@@ -95,7 +95,7 @@
                 </li>
                 <li>
                     <a href="{{ route('admin.dashboard') }}" class="flex items-center p-2.5 rounded-xl transition {{ request()->routeIs('admin.dashboard') ? 'bg-[#C1440E] text-white font-bold shadow-sm' : 'text-stone-700 hover:bg-stone-100' }}">
-                        <span class="text-base mr-3">📊</span>
+                        <svg class="w-4 h-4 mr-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4h6v6H4V4Zm10 10h6v6h-6v-6Zm0-10h6v6h-6V4Zm-10 10h6v6H4v-6Z"/></svg>
                         <span>Dashboard</span>
                     </a>
                 </li>
@@ -106,13 +106,13 @@
                 </li>
                 <li>
                     <a href="{{ route('admin.pos.index') }}" class="flex items-center p-2.5 rounded-xl transition {{ request()->routeIs('admin.pos.*') ? 'bg-[#C1440E] text-white font-bold shadow-sm' : 'text-stone-700 hover:bg-stone-100' }}">
-                        <span class="text-base mr-3">🛒</span>
+                        <svg class="w-4 h-4 mr-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 4h1.5L9 16m0 0h8m-8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-8.5-3h9.25L19 7H7.312"/></svg>
                         <span>Kasir</span>
                     </a>
                 </li>
                 <li>
                     <a href="{{ route('admin.transactions.index') }}" class="flex items-center p-2.5 rounded-xl transition {{ request()->routeIs('admin.transactions.*') ? 'bg-[#C1440E] text-white font-bold shadow-sm' : 'text-stone-700 hover:bg-stone-100' }}">
-                        <span class="text-base mr-3">🧾</span>
+                        <svg class="w-4 h-4 mr-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 8h6m-6 4h6m-6 4h4M5 3v18l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V3l-2 1-2-1-2 1-2-1-2 1-2-1-2 1-2-1Z"/></svg>
                         <span>Riwayat</span>
                     </a>
                 </li>
@@ -123,17 +123,16 @@
                 </li>
                 <li>
                     <a href="{{ route('admin.products.index') }}" class="flex items-center p-2.5 rounded-xl transition {{ request()->routeIs('admin.products.*') ? 'bg-[#C1440E] text-white font-bold shadow-sm' : 'text-stone-700 hover:bg-stone-100' }}">
-                        <span class="text-base mr-3">🍗</span>
+                        <svg class="w-4 h-4 mr-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 10V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v4m3-2 .917 11.923A1 1 0 0 1 17.92 21H6.08a1 1 0 0 1-.997-1.077L6 8h12Z"/></svg>
                         <span>Produk</span>
                     </a>
                 </li>
                 <li>
                     <a href="{{ route('admin.recipes.index') }}" class="flex items-center p-2.5 rounded-xl transition {{ request()->routeIs('admin.recipes.*') ? 'bg-[#C1440E] text-white font-bold shadow-sm' : 'text-stone-700 hover:bg-stone-100' }}">
-                        <span class="text-base mr-3">📖</span>
+                        <svg class="w-4 h-4 mr-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 19V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v13H7a2 2 0 0 0-2 2Zm0 0a2 2 0 0 0 2 2h12M9 3v14m7 0v4"/></svg>
                         <span>Resep</span>
                     </a>
                 </li>
-
 
                 {{-- FINANCE --}}
                 <li class="pt-4 pb-1 px-3 text-[10px] font-black tracking-wider text-stone-400 uppercase">
@@ -141,13 +140,13 @@
                 </li>
                 <li>
                     <a href="{{ route('admin.expenses.index') }}" class="flex items-center p-2.5 rounded-xl transition {{ request()->routeIs('admin.expenses.*') ? 'bg-[#C1440E] text-white font-bold shadow-sm' : 'text-stone-700 hover:bg-stone-100' }}">
-                        <span class="text-base mr-3">💸</span>
+                        <svg class="w-4 h-4 mr-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2Zm0 0V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v2m7 3h.01M16 14h.01"/></svg>
                         <span>Pengeluaran</span>
                     </a>
                 </li>
                 <li>
                     <a href="{{ route('admin.reports.index') }}" class="flex items-center p-2.5 rounded-xl transition {{ request()->routeIs('admin.reports.*') ? 'bg-[#C1440E] text-white font-bold shadow-sm' : 'text-stone-700 hover:bg-stone-100' }}">
-                        <span class="text-base mr-3">📊</span>
+                        <svg class="w-4 h-4 mr-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6.025A7.5 7.5 0 1 0 17.975 14H10V6.025Z"/><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.5 3c-.169 0-.334.014-.5.025V11h7.975c.011-.166.025-.331.025-.5A7.5 7.5 0 0 0 13.5 3Z"/></svg>
                         <span>Laporan</span>
                     </a>
                 </li>
@@ -158,19 +157,19 @@
                 </li>
                 <li>
                     <a href="{{ route('admin.printers.index') }}" class="flex items-center p-2.5 rounded-xl transition {{ request()->routeIs('admin.printers.*') ? 'bg-[#C1440E] text-white font-bold shadow-sm' : 'text-stone-700 hover:bg-stone-100' }}">
-                        <span class="text-base mr-3">🖨️</span>
+                        <svg class="w-4 h-4 mr-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linejoin="round" stroke-width="2" d="M16.444 18H19a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1h2.556M17 11V5a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v6h10ZM7 15h10v4a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1v-4Z"/></svg>
                         <span>Printer</span>
                     </a>
                 </li>
                 <li>
                     <a href="{{ route('admin.users.index') }}" class="flex items-center p-2.5 rounded-xl transition {{ request()->routeIs('admin.users.*') ? 'bg-[#C1440E] text-white font-bold shadow-sm' : 'text-stone-700 hover:bg-stone-100' }}">
-                        <span class="text-base mr-3">👤</span>
+                        <svg class="w-4 h-4 mr-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M4.5 17H4a1 1 0 0 1-1-1 3 3 0 0 1 3-3h1m0-3.05a2.5 2.5 0 1 1 0-4.9 2.5 2.5 0 0 1 0 4.9M19.5 17h.5a1 1 0 0 0 1-1 3 3 0 0 0-3-3h-1m0-3.05a2.5 2.5 0 1 0 0-4.9 2.5 2.5 0 0 0 0 4.9M15 19H9a1 1 0 0 1-1-1 4 4 0 0 1 4-4h2a4 4 0 0 1 4 4 1 1 0 0 1-1 1Zm-3-8a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></svg>
                         <span>Pengguna</span>
                     </a>
                 </li>
                 <li>
                     <a href="{{ route('admin.settings.index') }}" class="flex items-center p-2.5 rounded-xl transition {{ request()->routeIs('admin.settings.*') ? 'bg-[#C1440E] text-white font-bold shadow-sm' : 'text-stone-700 hover:bg-stone-100' }}">
-                        <span class="text-base mr-3">⚙️</span>
+                        <svg class="w-4 h-4 mr-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13v-2a1 1 0 0 0-1-1h-.757l-.427-1.032.535-.536a1 1 0 0 0 0-1.414l-1.414-1.414a1 1 0 0 0-1.414 0l-.536.535L15 6.757V6a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v.757l-1.032.427-.536-.535a1 1 0 0 0-1.414 0L6.604 8.066a1 1 0 0 0 0 1.414l.535.536L6.712 11H6a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h.712l.427 1.032-.535.536a1 1 0 0 0 0 1.414l1.414 1.414a1 1 0 0 0 1.414 0l.536-.535 1.032.427V20a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-.757l1.032-.427.536.535a1 1 0 0 0 1.414 0l1.414-1.414a1 1 0 0 0 0-1.414l-.535-.536.427-1.032H20a1 1 0 0 0 1-1ZM12 15a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z"/></svg>
                         <span>Pengaturan</span>
                     </a>
                 </li>

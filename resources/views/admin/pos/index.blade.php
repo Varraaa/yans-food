@@ -59,9 +59,11 @@
     {{-- PAGE HEADER --}}
     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-            <h1 class="text-xl sm:text-2xl font-black text-stone-900 font-serif flex items-center gap-2">
-                <span>🛒</span>
-                <span>Kasir</span>
+            <h1 class="text-xl sm:text-2xl font-black text-stone-900 font-serif flex items-center gap-2.5">
+                <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-orange-100 text-[#C1440E]">
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 4h1.5L9 16m0 0h8m-8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-8.5-3h9.25L19 7H7.312"/></svg>
+                </span>
+                <span>Kasir POS</span>
             </h1>
             <p class="text-xs sm:text-sm text-stone-500 mt-0.5">
                 Panel kasir penjualan langsung &amp; cetak struk pesanan Yan's Food.
