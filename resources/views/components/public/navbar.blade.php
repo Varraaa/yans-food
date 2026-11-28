@@ -66,8 +66,8 @@
                 </div>
             </div>
             <div class="flex flex-col justify-center leading-none">
-                <span class="text-xl sm:text-[22px] font-black text-on-surface tracking-[-0.03em] font-brand group-hover:text-primary transition-colors">Yan's Food</span>
-                <span class="text-[9px] sm:text-[10px] font-black uppercase tracking-[0.20em] text-primary pt-1 font-brand">Dapur Kuliner Rumahan</span>
+                <span class="text-lg sm:text-xl font-semibold text-stone-900 tracking-tight font-sans group-hover:text-primary transition-colors">Yan's Food</span>
+                <span class="text-[10px] sm:text-[11px] font-medium text-primary tracking-wider uppercase pt-1 font-sans">Dapur Kuliner Rumahan</span>
             </div>
         </a>
 

@@ -14,8 +14,8 @@
                         </div>
                     </div>
                     <div class="flex flex-col leading-none">
-                        <span class="text-2xl sm:text-3xl font-black text-tertiary-fixed tracking-[-0.03em] font-brand">Yan's Food</span>
-                        <span class="text-[10px] font-black uppercase tracking-[0.20em] text-[#D6A253] pt-1 font-brand">Dapur Kuliner Rumahan</span>
+                        <span class="text-xl sm:text-2xl font-semibold text-tertiary-fixed tracking-tight font-sans">Yan's Food</span>
+                        <span class="text-[10px] sm:text-[11px] font-medium text-[#D6A253] tracking-wider uppercase pt-1 font-sans">Dapur Kuliner Rumahan</span>
                     </div>
                 </div>
                 <p class="font-body-sm text-surface-variant leading-relaxed">
