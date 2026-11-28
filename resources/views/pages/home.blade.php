@@ -50,32 +50,32 @@
             <!-- Right Visual Interactive Photo Card (md:col-span-5) with Modern Floating UX (§3.A) -->
             <div class="md:col-span-5 relative flex justify-center w-full" data-hero-step="badge">
                 <a href="{{ url('/menu') }}" 
-                   class="group relative block w-full max-w-[280px] sm:max-w-xs md:max-w-[290px] lg:max-w-md aspect-[4/5] max-h-[360px] sm:max-h-[420px] md:max-h-[440px] rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-700 border-4 border-surface-warm bg-surface-container cursor-pointer select-none animate-float-slow"
+                   class="hero-culinary-card group relative block w-full max-w-[280px] sm:max-w-xs md:max-w-[290px] lg:max-w-md aspect-[4/5] max-h-[360px] sm:max-h-[420px] md:max-h-[440px] rounded-3xl overflow-hidden shadow-xl hover:shadow-[0_28px_60px_-12px_rgba(155,49,0,0.28)] transition-all duration-700 border-4 border-surface-warm hover:border-primary/30 bg-surface-container cursor-pointer select-none animate-float-slow hover:scale-[1.03]"
                    aria-label="Lihat Semua Menu dan Sajian Kuliner Yan's Food">
                     
-                    <!-- Culinary Photo with Smooth Hover Zoom -->
+                    <!-- Culinary Photo with Smooth Satisfying Hover Zoom -->
                     <img src="{{ asset('images/Menu/menu.png') }}" 
                          alt="Sajian kuliner otentik Yan's Food" 
-                         class="w-full h-full object-cover img-zoom group-hover:scale-105">
+                         class="hero-culinary-img w-full h-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-110">
 
                     <!-- Subtle Dark Gradient Scrim for Bottom Legibility -->
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500 pointer-events-none"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-700 pointer-events-none"></div>
 
                     <!-- Interactive Glassmorphic Editorial Card at Bottom -->
-                    <div class="absolute bottom-3.5 left-3.5 right-3.5 z-20 p-2.5 sm:p-4 rounded-2xl bg-[#FDFBF7]/95 backdrop-blur-md shadow-lg border border-white/70 flex items-center justify-between gap-2 sm:gap-3 transition-transform duration-500 group-hover:-translate-y-1">
+                    <div class="absolute bottom-3.5 left-3.5 right-3.5 z-20 p-2.5 sm:p-4 rounded-2xl bg-[#FDFBF7]/95 backdrop-blur-md shadow-lg border border-white/70 flex items-center justify-between gap-2 sm:gap-3 transition-all duration-500 group-hover:-translate-y-1.5 group-hover:shadow-xl group-hover:border-primary/30">
                         <div class="flex items-center gap-2 sm:gap-3 min-w-0">
-                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-orange-100 text-primary flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-white transition-colors duration-500">
+                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-orange-100 text-primary flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-white transition-colors duration-500 shadow-2xs">
                                 <span class="material-symbols-outlined text-[18px] sm:text-[22px]">restaurant_menu</span>
                             </div>
                             <div class="min-w-0">
-                                <p class="font-headline-sm text-on-surface text-xs sm:text-sm font-bold font-serif truncate">Kudapan & Makanan Hangat</p>
+                                <p class="font-headline-sm text-on-surface text-xs sm:text-sm font-bold font-serif truncate group-hover:text-primary transition-colors">Kudapan &amp; Makanan Hangat</p>
                                 <p class="font-body-sm text-secondary text-[10px] sm:text-xs truncate">Resep Asli Racikan Keluarga</p>
                             </div>
                         </div>
 
                         <!-- Micro Interactive Chevron Button -->
                         <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shrink-0 shadow-2xs">
-                            <span class="material-symbols-outlined text-[15px] sm:text-[17px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+                            <span class="material-symbols-outlined text-[15px] sm:text-[17px] group-hover:translate-x-1 transition-transform duration-300">arrow_forward</span>
                         </div>
                     </div>
                 </a>

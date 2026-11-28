@@ -617,6 +617,25 @@ button, a, [role="button"], input[type="submit"], input[type="button"] {
         will-change: transform;
     }
 
+    .hero-culinary-card {
+        transition: transform 650ms var(--ease-cinematic), box-shadow 650ms var(--ease-cinematic), border-color 450ms ease;
+    }
+
+    .hero-culinary-card:hover {
+        animation-play-state: paused;
+    }
+
+    .hero-culinary-img {
+        transition: transform 750ms var(--ease-cinematic), filter 650ms var(--ease-cinematic);
+        transform-origin: center;
+        will-change: transform;
+    }
+
+    .hero-culinary-card:hover .hero-culinary-img {
+        transform: scale(1.09) rotate(-0.5deg);
+        filter: contrast(1.04) saturate(1.06);
+    }
+
     /* Ambient Floating Micro-interactions */
     .animate-float-slow {
         animation: float-gentle 4.5s ease-in-out infinite;
