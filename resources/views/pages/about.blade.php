@@ -40,8 +40,8 @@
                                     <span class="material-symbols-outlined text-[22px]">skillet</span>
                                 </div>
                                 <div>
-                                    <p class="font-headline-sm text-on-surface font-serif text-base">Tradisi Dapur Nenek</p>
-                                    <p class="font-body-sm text-secondary text-xs sm:text-sm">Resep turun-temurun dengan rempah alami utuh tanpa jalan pintas.</p>
+                                    <p class="font-headline-sm text-on-surface font-serif text-base">Tradisi Dapur Kami</p>
+                                    <p class="font-body-sm text-secondary text-xs sm:text-sm">Resep buatan sendiri dengan rempah alami utuh tanpa jalan pintas.</p>
                                 </div>
                             </div>
                         </div>
