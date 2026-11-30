@@ -155,6 +155,15 @@ class TransactionService
             // ==========================================
             DB::commit();
 
+            // Real-Time Sync & Broadcasting ke Mobile & Web
+            try {
+                \Illuminate\Support\Facades\Cache::forever('latest_transaction_id', $transaction->id);
+                \Illuminate\Support\Facades\Cache::forever('latest_transaction_updated_at', now('Asia/Jakarta')->timestamp);
+                event(new \App\Events\TransactionCreated($transaction));
+            } catch (\Throwable $e) {
+                \Illuminate\Support\Facades\Log::warning('Broadcast TransactionCreated failed: ' . $e->getMessage());
+            }
+
             return $transaction->load('items');
 
         } catch (Exception $e) {
